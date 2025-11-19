@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Full Website</title>
+
+    <style>
+      
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+        }
+
+       
+        nav {
+            width: 100%;
+            background: #515050;
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav .container {
+            width: 90%;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            text-shadow: 2px 2px 2px black;
+        }
+
+        nav ul li a:hover {
+            color: #467d7d;
+        }
+
+        
+        .hero {
+            height: 90vh;
+            background: url('https://media.istockphoto.com/id/2209753471/photo/hands-of-male-sitting-in-front-of-computer-focused-on-developing-code-for-ai-driven.webp?a=1&b=1&s=612x612&w=0&k=20&c=mhtVUio5HZ51FBX_HcCooZK2FiErbqyIHHq4S1Y-ThA=') no-repeat center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            text-shadow: 5px 5px 5px white;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin: 15px 0;
+        }
+
+        .hero button {
+            padding: 12px 30px;
+            background: #467d7d;
+            color: white;
+            border: none;
+            font-size: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 2px 2px 2px rgb(137, 134, 134);
+        }
+
+        .hero button:hover {
+            background: #183D3D;
+        }
+
+     
+        .about {
+            padding: 60px 10%;
+            /* background: #183D3D; */
+            
+        }
+
+        .about h2 {
+            font-size: 40px;
+            text-align: center;
+            margin-bottom: 20px;
+            color: rgb(5, 5, 5);
+        }
+
+        .about p {
+            color: rgb(2, 2, 2);
+            font-size: 18px;
+            line-height: 1.7;
+            text-align: center;
+        }
+
+        
+        .services {
+            padding: 60px 10%;
+            /* background: #5C8374; */
+            color: rgb(8, 8, 8);
+        }
+
+        .services h2 {
+            text-align: center;
+            font-size: 40px;
+        }
+
+        .service-boxes {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+           
+        }
+
+        .box {
+            width: 30%;
+            background: #93B1A6;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .box h3 {
+            margin-bottom: 10px;
+        }
+
+      
+        .contact {
+            padding: 60px 10%;
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        form {
+            width: 60%;
+            margin: auto;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #302f2f;
+            border-radius: 5px;
+            border-style: dashed;
+        }
+
+        form button {
+            width: 100%;
+            padding: 12px;
+            background: #184646;
+            color: white;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            border-style: dashed;
+            border-color: white;
+        }
+       
+
+        form button:hover {
+            background:  #467d7d;
+        }
+
+       
+        footer {
+            background: #1e1e1e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media(max-width: 900px) {
+            .box {
+                width: 100%;
+            }
+
+            nav ul {
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+   
+    <nav>
+        <div class="container">
+            <h2>MyWebsite</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    
+    <section class="hero" id="home">
+        <div>
+            <h1>Welcome to My Website</h1>
+            <p>Your complete HTML & CSS project</p>
+            <button>Get Started</button>
+        </div>
+    </section>
+
+    
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            This is a full website created using only HTML and CSS. 
+            It includes a navbar, hero section, services, contact form, and footer. 
+            You can use it as your school/college project or portfolio.
+        </p>
+    </section>
+
+   
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="service-boxes">
+            <div class="box">
+                <h3>Web Design</h3>
+                <p>Beautiful and modern UI/UX designs.</p>
+            </div>
+
+            <div class="box">
+                <h3>Web Development</h3>
+                <p>Custom and responsive full websites.</p>
+            </div>
+
+            <div class="box">
+                <h3>Support</h3>
+                <p>24/7 online support for all your needs.</p>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Name" required>
+            <input type="email" placeholder="Enter Email" required>
+            <input type="password" placeholder="Enter your password" required>
+            <textarea placeholder="Enter your message" rows="5" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+  
+    <footer>
+        <p>&copy; 2025 MyWebsite | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
